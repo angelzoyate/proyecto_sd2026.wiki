@@ -19,14 +19,14 @@ _- Retroalimentación de progreso:_ indicadores visuales básicos que reflejen s
 
 **2. Deportista por Salud o Control de Peso:**
 
-_- Seguimiento integral de peso y asistencia: _control cuantitativo de su evolución antropométrica y registro de regularidad en sus entrenamientos.
+_- Seguimiento integral de peso y asistencia:_ control cuantitativo de su evolución antropométrica y registro de regularidad en sus entrenamientos.
 
 _- Metas simples y constancia visual:_ gráficos de hábitos y adherencia alimenticia presentados de forma amigable.
 
--_ Rutinas flexibles e intuitivas: _planes de ejercicio de fuerza y movilidad adaptados sin modismos ni lenguaje técnico complejo.
+_- Rutinas flexibles e intuitivas:_ planes de ejercicio de fuerza y movilidad adaptados sin modismos ni lenguaje técnico complejo.
 
 **3. Deportista de Fuerza / Alto Rendimiento:**
 
-_- Historial preciso por ejercicio: _desglose detallado de cargas, series, repeticiones, RPE/RIR y rendimiento por sesión.
+_- Historial preciso por ejercicio:_ desglose detallado de cargas, series, repeticiones, RPE/RIR y rendimiento por sesión.
 
 _- Personalización y agilidad:_ capacidad para crear, editar y estructurar rutinas propias rápidamente.
